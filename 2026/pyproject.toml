@@ -7,7 +7,9 @@ authors = [
     { name = "Bixente Cornelis", email = "bixente.cornelis@hotmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "numpy>=2.5.5",
+]
 
 [project.scripts]
 2026 = "_2026:main"
