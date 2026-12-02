@@ -45,19 +45,17 @@ def part2(data) -> int:
 
     new_string = ""
     while any(v != 0 for v in amounts.values()):
-        i = lookup[current]
-
-        next = current
+        next_letter = current
         for _ in options:
-            j = lookup[next]
-            if amounts[next] > 0:
-                new_string += next * amounts[next]
-                amounts[next] = 0
-                current = next
+            j = lookup[next_letter]
+            if amounts[next_letter] > 0:
+                new_string += next_letter * amounts[next_letter]
+                amounts[next_letter] = 0
+                current = next_letter
                 break
             else:
                 j = (j - 1) % len(options)
-                next = options[j]
+                next_letter = options[j]
 
     return part1([new_string])
 
