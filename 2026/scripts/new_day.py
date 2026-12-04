@@ -1,3 +1,5 @@
+"""-"""
+
 import sys
 from pathlib import Path
 
@@ -7,14 +9,17 @@ SOLVE_TEMPLATE = """from _2026.utils import read_input
 
 
 def parse(raw: str):
+    \"\"\"Parses the input data.\"\"\"
     return raw.strip().splitlines()
 
 
 def part1(data) -> int:
+    \"\"\"Solves part 1 of the puzzle.\"\"\"
     return len(data)
 
 
 def part2(data) -> int:
+    \"\"\"Solves part 2 of the puzzle.\"\"\"
     return len(data)
 
 
