@@ -7,6 +7,7 @@ from _2026.utils import read_input
 
 
 def parse_adj(data) -> dict[int, set[int]]:
+    """Parses the input data into an adjacency list representation of the graph."""
     adj: dict[int, set[int]] = defaultdict(set)
     lines = data.splitlines() if isinstance(data, str) else data
     for line in lines:
